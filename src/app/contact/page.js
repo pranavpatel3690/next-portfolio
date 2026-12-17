@@ -76,7 +76,7 @@ export default function Contact() {
         </div>
         <div id="contact-socials">
           <a
-            href="https://instagram.com/prnv_patel_"
+            href="https://instagram.com/ranchoopatel"
             target="_blank"
             rel="noopener noreferrer"
             className="contact-social-icon"

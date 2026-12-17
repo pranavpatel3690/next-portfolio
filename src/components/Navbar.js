@@ -105,7 +105,7 @@ export default function Navbar() {
           </div>
           <div id="menu-footer">
             <a
-              href="https://instagram.com/prnv_patel_"
+              href="https://instagram.com/ranchoopatel"
               target="_blank"
               rel="noopener noreferrer"
               className="menu-social"

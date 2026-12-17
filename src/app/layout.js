@@ -57,7 +57,7 @@ export default function RootLayout({ children }) {
               email: "helloranchoo@gmail.com",
               telephone: "+12265064033",
               sameAs: [
-                "https://instagram.com/prnv_patel_"
+                "https://instagram.com/ranchoopatel"
               ]
             })
           }}
